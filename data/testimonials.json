@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Sarah Johnson",
+    "role": "CEO",
+    "company": "TechStart Inc",
+    "content": "Navite Soft transformed our digital presence completely. Their team's expertise and dedication resulted in a 300% increase in our online conversions. Highly recommended!",
+    "rating": 5,
+    "image": ""
+  },
+  {
+    "name": "Michael Chen",
+    "role": "Product Manager",
+    "company": "InnovateLabs",
+    "content": "Working with Navite Soft was a game-changer. They delivered our mobile app ahead of schedule with exceptional quality. The team's professionalism and technical skills are outstanding.",
+    "rating": 5,
+    "image": ""
+  },
+  {
+    "name": "Emily Rodriguez",
+    "role": "Marketing Director",
+    "company": "GrowthCo",
+    "content": "The SEO and digital marketing services provided by Navite Soft exceeded our expectations. We saw a 250% increase in organic traffic within just 6 months. Fantastic results!",
+    "rating": 5,
+    "image": ""
+  }
+]

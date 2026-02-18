@@ -1,0 +1,74 @@
+[
+  {
+    "icon": "Code",
+    "title": "Web Development",
+    "description": "Build powerful, scalable web applications using modern technologies and best practices.",
+    "features": [
+      "Custom web application development",
+      "E-commerce solutions",
+      "Progressive Web Apps (PWA)",
+      "API development & integration",
+      "Performance optimization"
+    ]
+  },
+  {
+    "icon": "Smartphone",
+    "title": "Mobile App Development",
+    "description": "Create stunning native and cross-platform mobile applications for iOS and Android.",
+    "features": [
+      "Native iOS & Android apps",
+      "Cross-platform development",
+      "App Store optimization",
+      "Mobile UI/UX design",
+      "App maintenance & updates"
+    ]
+  },
+  {
+    "icon": "Palette",
+    "title": "UI/UX Design",
+    "description": "Design beautiful, intuitive user interfaces that deliver exceptional user experiences.",
+    "features": [
+      "User research & personas",
+      "Wireframing & prototyping",
+      "Visual design & branding",
+      "Usability testing",
+      "Design systems"
+    ]
+  },
+  {
+    "icon": "Search",
+    "title": "SEO Optimization",
+    "description": "Improve your online visibility and drive organic traffic with data-driven SEO strategies.",
+    "features": [
+      "Technical SEO audit",
+      "Keyword research & strategy",
+      "On-page optimization",
+      "Link building campaigns",
+      "Performance tracking & reporting"
+    ]
+  },
+  {
+    "icon": "Share2",
+    "title": "Social Media Marketing",
+    "description": "Engage your audience and build brand awareness through strategic social media campaigns.",
+    "features": [
+      "Social media strategy",
+      "Content creation & curation",
+      "Community management",
+      "Paid social advertising",
+      "Analytics & insights"
+    ]
+  },
+  {
+    "icon": "Target",
+    "title": "Branding & Strategy",
+    "description": "Develop compelling brand identities and strategic plans that resonate with your audience.",
+    "features": [
+      "Brand identity development",
+      "Logo & visual design",
+      "Brand guidelines",
+      "Market positioning",
+      "Content strategy"
+    ]
+  }
+]

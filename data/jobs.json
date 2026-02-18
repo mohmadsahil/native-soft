@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Senior Full Stack Developer",
+    "department": "Engineering",
+    "location": "San Francisco, CA / Remote",
+    "type": "Full-time",
+    "description": "We're seeking an experienced Full Stack Developer to join our engineering team. You'll work on cutting-edge projects using modern technologies and collaborate with a talented team to deliver exceptional solutions.",
+    "skills": [
+      "React",
+      "Node.js",
+      "TypeScript",
+      "PostgreSQL",
+      "AWS"
+    ]
+  },
+  {
+    "title": "UI/UX Designer",
+    "department": "Design",
+    "location": "Remote",
+    "type": "Full-time",
+    "description": "Join our design team to create beautiful, user-centric designs that delight our clients. We're looking for a creative designer with a passion for crafting exceptional user experiences.",
+    "skills": [
+      "Figma",
+      "Adobe XD",
+      "Prototyping",
+      "User Research",
+      "Design Systems"
+    ]
+  },
+  {
+    "title": "Digital Marketing Specialist",
+    "department": "Marketing",
+    "location": "New York, NY / Hybrid",
+    "type": "Full-time",
+    "description": "Help our clients grow their online presence through strategic digital marketing campaigns. You'll manage SEO, social media, and content marketing initiatives for diverse clients.",
+    "skills": [
+      "SEO",
+      "Google Analytics",
+      "Social Media",
+      "Content Marketing",
+      "PPC"
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "name": "David Anderson",
+    "role": "CEO & Founder",
+    "bio": "Visionary leader with 15+ years in tech industry, passionate about innovation."
+  },
+  {
+    "name": "Jessica Martinez",
+    "role": "Chief Technology Officer",
+    "bio": "Tech expert specializing in scalable architectures and emerging technologies."
+  },
+  {
+    "name": "Robert Kim",
+    "role": "Head of Design",
+    "bio": "Award-winning designer with a keen eye for creating stunning user experiences."
+  },
+  {
+    "name": "Amanda Foster",
+    "role": "Marketing Director",
+    "bio": "Strategic marketer driving growth through data-driven campaigns and insights."
+  },
+  {
+    "name": "James Wilson",
+    "role": "Lead Developer",
+    "bio": "Full-stack expert building robust, high-performance web applications."
+  },
+  {
+    "name": "Lisa Patel",
+    "role": "Project Manager",
+    "bio": "Organized leader ensuring seamless project delivery and client satisfaction."
+  },
+  {
+    "name": "Chris Thompson",
+    "role": "UX Research Lead",
+    "bio": "User-focused researcher uncovering insights that drive product success."
+  },
+  {
+    "name": "Elena Volkov",
+    "role": "DevOps Engineer",
+    "bio": "Infrastructure specialist optimizing deployment and system reliability."
+  }
+]
